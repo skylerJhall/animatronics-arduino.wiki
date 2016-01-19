@@ -15,3 +15,4 @@
 ![](http://pre07.deviantart.net/4fe1/th/pre/f/2014/250/a/e/upgraded_mechanical_soldier_with_plasma_cannon_by_zilochius-d7ybf0m.jpg)
 ![](http://pre06.deviantart.net/4b54/th/pre/f/2013/167/9/8/dieselpunk_shock_trooper_mk_ii__2__by_zilochius-d69d1w7.jpg)
 [IDEA](http://zilochius.deviantart.com/art/The-Eternal-Plague-Cybermancer-version-529554248)
+![](https://s-media-cache-ak0.pinimg.com/736x/fa/99/7d/fa997dd88c99495cf6895e147c0eaf9c.jpg)
