@@ -1,3 +1,4 @@
+![Test](http://pre15.deviantart.net/0a6b/th/pre/f/2014/049/1/7/steampunk_robot_mask_mk_i_by_zilochius-d76znop.jpg)
 ## Welcome to the animatronics-arduino wiki!
 ###Check out 
       webpage for references for hand - http://www.instructables.com/id/Arduino-Animatronic-Hand-Mark-1/
